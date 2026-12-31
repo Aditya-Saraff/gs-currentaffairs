@@ -474,6 +474,7 @@ In files 02 to 05, these points carry the tag `Extra`.
 - Nothing was deleted. Topics outside the 300 pages are marked **[C]**, so you can still look them up.
 - "Core pages" leaves out self-tests (about 7 pages), corrections and sources.
 - **August–November** was planned at about **110 pages**. These 95 leave about **15** for Defence, Culture and the quick list.
+- **File 08, Defence, is built: about 10 pages.** That is more than its share of the 15. Its ranks, headquarters, aircraft and exercise tables serve the whole year, so about 3 pages move here from Defence's December–April share. Its total stays **16**, and the plan stays **300**.
 - **[A] now means "revise every cycle"**. [B] means "read once".
 
 ---

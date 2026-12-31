@@ -297,7 +297,7 @@ SCIENCE, TECHNOLOGY & HEALTH
 | **Shahed-136** | Iran | One-way **attack drone** |
 | **GBU-57** | US | "Bunker-buster" bomb for deep targets |
 
-- **India:** **Agni-V** is **ballistic**; **BrahMos** is a supersonic **cruise** missile. India's own systems will be in the Defence file.
+- **India:** **Agni-V** is **ballistic**; **BrahMos** is a supersonic **cruise** missile. India's own systems are in file 08.
 
 ---
 
