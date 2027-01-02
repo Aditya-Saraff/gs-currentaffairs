@@ -20,8 +20,9 @@ Everything is in the [`UPSC CSE 2027`](UPSC%20CSE%202027) folder. Each set has i
 | 07 | **March to May 2026** | Catch-up notes, all subjects; built from official releases, news reports and topic lists | [Read](UPSC%20CSE%202027/March%20to%20May%202026/07_March-May_2026_All_Subjects.md) · [PDF](UPSC%20CSE%202027/March%20to%20May%202026/07_March-May_2026_All_Subjects.pdf) |
 | 08 | **Defence and Internal Security** | Commands, ranks, missiles, aircraft, navy, purchases, exercises, borders, cyber fraud | [Read](UPSC%20CSE%202027/Defence%20and%20Internal%20Security/08_Defence_Internal_Security_Aug-Nov_2026.md) · [PDF](UPSC%20CSE%202027/Defence%20and%20Internal%20Security/08_Defence_Internal_Security_Aug-Nov_2026.pdf) |
 | 09 | **Running Schemes and Concepts** | Topics that stay in the news for years: a short scheme safety net, digital money, climate rules and treaties, ocean and weather terms, biotech, big science, groupings, places | [Read](UPSC%20CSE%202027/Running%20Schemes%20and%20Concepts/09_Running_Schemes_and_Concepts.md) · [PDF](UPSC%20CSE%202027/Running%20Schemes%20and%20Concepts/09_Running_Schemes_and_Concepts.pdf) |
+| 10 | **Culture and Quick List** | UNESCO lists, temples and sites, Birsa Munda, Lachit Borphukan, classical languages, Kumbh, crafts, prizes, sport, important days | [Read](UPSC%20CSE%202027/Culture%20and%20Quick%20List/10_Culture_and_Quick_List_Aug-Nov_2026.md) · [PDF](UPSC%20CSE%202027/Culture%20and%20Quick%20List/10_Culture_and_Quick_List_Aug-Nov_2026.pdf) |
 
-Files 01–05 and 08 cover **August–November 2026**. File 09 is not tied to a month. The notes refer to each other by file number, for example "see file 05".
+Files 01–05, 08 and 10 cover **August–November 2026**. File 09 is not tied to a month. The notes refer to each other by file number, for example "see file 05".
 
 ## How to read the notes
 
@@ -53,8 +54,6 @@ At a steady **4 pages an hour**, the 360 core and catch-up pages take about **90
 
 ## Still to come
 
-- [ ] Culture in the news, August–November 2026
-- [ ] Quick list: awards, appointments, sport, days and books
 - [ ] December 2026 to April 2027 updates
 - [ ] Budget 2027-28 and Economic Survey, after they are released
 

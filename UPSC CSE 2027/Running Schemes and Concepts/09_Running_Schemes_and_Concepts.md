@@ -24,10 +24,10 @@ Topics that stay in the news for years, so monthly notes rarely explain them. Th
 RUNNING CONCEPTS & SCHEME SAFETY NET
 ├── 1 SCHEME SAFETY NET ....... One line and one trap each │ Checklist
 ├── 2 MONEY AND STATES ........ 16th FC │ Labour codes │ Digital rupee │ MPI │ Bonds
-├── 3 CLIMATE RULES ........... LT-LEDS │ CCTS │ CBAM │ Climate money │ Treaties
+├── 3 CLIMATE RULES ........... LT-LEDS │ CCTS │ CBAM │ Treaties │ EPR │ CRZ
 ├── 4 OCEAN, WEATHER, NATURE .. Carbon capture │ Bleaching │ Cloudburst │ Gharial
 ├── 5 BIOTECH & BIG SCIENCE ... Gene editing │ RNA drugs │ LIGO │ NISAR │ LiDAR
-├── 6 ENERGY & DEVICES ........ Hydrogen colours │ Batteries │ Stealth │ RTG
+├── 6 ENERGY & DEVICES ........ Batteries │ Perovskite │ Stealth │ RTG
 ├── 7 GROUPS, TREATIES, PLACES  AUKUS │ MTCR │ CTBT │ Tigray │ Suwalki │ Svalbard
 └── 8 LISTS & SMALL DETAILS ... UN years │ Awards │ Zero FIR │ Moidams
 ```
@@ -305,6 +305,23 @@ The digital rupee (e₹) is India's **central bank digital currency**.
 
 ⚠ Member counts differ between sources, so skip them.
 
+## 3.9 Who cleans up, and who may build on the coast [A] NEW ✔ (EPR)
+
+**Extended Producer Responsibility (EPR):** the company that makes or imports a product must see that its waste is recycled. In India it covers:
+
+**plastic packaging │ e-waste │ batteries │ tyres │ used oil │ scrap aluminium, copper and zinc** (from **1 April 2026**)
+
+**Coastal Regulation Zone (CRZ) rules, 2019** (static), made under the **Environment (Protection) Act, 1986**:
+
+| Zone | What it is |
+|---|---|
+| **CRZ-I** | Most sensitive: mangroves, corals, turtle nesting grounds, and land between the tides |
+| **CRZ-II** | Built-up **urban** coast |
+| **CRZ-III** | **Rural** coast. No building within **50 m** of the high tide line if densely peopled, **200 m** if not |
+| **CRZ-IV** | The **water**, out to **12 nautical miles** |
+
+**Trap:** EPR puts the duty on the **producer**, not on the buyer or the city.
+
 ---
 
 # 4. Ocean, weather and nature
@@ -460,21 +477,7 @@ The digital rupee (e₹) is India's **central bank digital currency**.
 
 # 6. Energy and devices
 
-## 6.1 Colours of hydrogen [A] NEW ✔ (targets) **PYQ 2023, 2026**
-
-| Colour | Made from |
-|---|---|
-| **Grey** | **Natural gas**; CO₂ is released. Most hydrogen today |
-| **Blue** | Natural gas **with carbon capture** |
-| **Green** | **Splitting water** with **renewable** power |
-| **Pink** | Splitting water with **nuclear** power |
-
-- **India's mission, by 2030:** **5 million tonnes** a year; about **125 GW** of new renewable power; nearly **50 million tonnes** of CO₂ avoided each year.
-- **Fuel cell:** hydrogen + oxygen gives power; the exhaust is **water vapour**.
-
-**Trap (2026):** hydrogen from gas with carbon capture is **blue**, not green.
-
-## 6.2 Storing power [A] ✔ **PYQ 2024, 2025**
+## 6.1 Storing power [A] ✔ **PYQ 2024, 2025**
 
 - **Pumped storage:** pump water **up** when power is cheap; release it through turbines when demand is high. It is a **long-duration battery**, not irrigation. It **uses more power than it gives back**.
 - **India, mid-2026:** about **7.4 GW** pumped storage and **2.9 GW** batteries.
@@ -490,13 +493,13 @@ The digital rupee (e₹) is India's **central bank digital currency**.
 
 **Trap (2025):** graphite is the **anode**, not the cathode.
 
-## 6.3 Perovskite solar cells [B] ✔
+## 6.2 Perovskite solar cells [B] ✔
 
 - Thin, light, cheap crystal layer. Placed **on top of silicon**, it makes a **tandem cell** that catches more colours of light.
 - **IIT Bombay** reported about **30%** efficiency in March 2026. A single silicon cell has a limit near 29%.
 - **Weak points:** damaged by **moisture, heat and ultraviolet light**; many contain **lead**.
 
-## 6.4 Six devices [B] (static) **PYQ 2024, 2025, 2026**
+## 6.3 Six devices [B] (static) **PYQ 2024, 2025, 2026**
 
 | Device | Remember |
 |---|---|
@@ -624,15 +627,16 @@ The digital rupee (e₹) is India's **central bank digital currency**.
 
 - **2025 awards** (announced in 2026): reports say **nobody** got the Khel Ratna; 17 Arjuna awards and five for coaches.
 
-## 8.3 Details missing from files 03 and 04 [A] NEW ✔ **PYQ 2026**
+## 8.3 Extra details for files 02, 03 and 04 [A] ✔ **PYQ 2026**
 
-I checked these files against 2026 questions. These points were missing:
+The main topics are in those files. These details are not:
 
-- **Zero FIR:** lodged at **any** police station, for a **cognizable** offence. It may be given **electronically**, but this is **optional**; the person must then **sign within three days**.
+- **Zero FIR** (file 03): the offence must be **cognizable**. Lodging it **electronically** is **optional**; the person must then **sign within three days**.
 - **Preliminary enquiry:** allowed for offences carrying **3 to under 7 years**, with permission from a **DSP**, and finished in **14 days**.
-- **Rare earths:** **17** metals. Largest miners: **China** (about 69%), then the **US**. India is far behind.
-- **Private space:** **Agnikul Cosmos** flew a rocket with a **3D-printed engine** (2024). **Skyroot** builds **Vikram** (static).
-- **Language models** choose the next word by **probability**. They can carry **bias** from their training data.
+- **Rare earths** (file 04): the largest miners are **China** (about 69%), then the **US**. India is far behind.
+- **Green hydrogen** (file 02): the 2030 target needs about **125 GW** of new renewable power and would avoid nearly **50 million tonnes** of CO₂ a year.
+- **Private space:** **Agnikul Cosmos** flew a rocket with a **3D-printed engine** in 2024 (static).
+- **Language models** choose the next word by **probability**; they do not look up facts (static).
 - **Moidams** (Assam): **burial mounds** of **Ahom** kings and nobles, at **Charaideo**. World Heritage since **2024**. They were not forts.
 
 ---
@@ -645,7 +649,7 @@ UPSC mostly asks in this form. For each, decide **which statements are correct**
 2. **CCTS:** (1) It fixes a total cap for each factory. (2) One certificate equals one tonne of CO₂ equivalent.
 3. **HFCs:** (1) They destroy the ozone layer. (2) They are controlled by the Kigali Amendment.
 4. **Coral bleaching:** (1) Corals lose their algae. (2) A bleached coral is always dead.
-5. **Hydrogen:** (1) Hydrogen from natural gas with carbon capture is green. (2) Green hydrogen needs renewable power.
+5. **Green rules:** (1) Under EPR, the city must recycle the waste. (2) The coastal rules also cover the sea out to 12 nautical miles.
 6. **siRNA drugs:** (1) They cut the patient's DNA. (2) They stop a protein from being made.
 7. **LIGO-India:** (1) It is a radio telescope. (2) It is being built in Maharashtra.
 8. **CTBT:** (1) It is in force. (2) India has not signed it.
@@ -660,7 +664,7 @@ UPSC mostly asks in this form. For each, decide **which statements are correct**
 2. Only 2. The target is per unit of output.
 3. Only 2. HFCs warm the climate.
 4. Only 1. It can recover.
-5. Only 2. The first is blue hydrogen.
+5. Only 2. The producer must do it.
 6. Only 2. They act on messenger RNA.
 7. Only 2. It detects gravitational waves.
 8. Only 2. Nine listed countries have not ratified.
@@ -684,7 +688,7 @@ UPSC mostly asks in this form. For each, decide **which statements are correct**
 - Cross-check: [Insights PT 2026 schemes booklet](https://www.insightsonindia.com/wp-content/uploads/2026/03/INSIGHTS-PT-2026-Exclusive-Government-Schemes.pdf)
 - Schemes: [PMMVY](https://pib.gov.in/PressReleasePage.aspx?PRID=2357602), [PMSMA](https://pmsma.mohfw.gov.in/about-scheme/), [free grain](https://www.pmindia.gov.in/en/news_updates/free-foodgrains-for-81-35-crore-beneficiaries-for-five-years-cabinet-decision/), [PM-SYM](https://labour.gov.in/pm-sym), [Atal Pension](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/), [Jal Jeevan](https://pib.gov.in/PressReleasePage.aspx?PRID=2237548), [PMAY-Urban 2.0](https://pmaymis.gov.in/PMAYMIS2_2024/faq.html), [Ujjwala refills](https://www.businesstoday.in/india/story/ujjwala-lpg-subsidy-subsidised-refills-cut-from-nine-to-four-a-year-how-much-more-will-households-pay-576509-2026-12-30), [Surya Ghar](https://www.deccanherald.com/india/over-75-lakh-households-get-rooftop-solar-under-pm-surya-ghar-scheme-pralhad-joshi-in-lok-sabha-4265654), [PM-KUSUM](https://www.downtoearth.org.in/energy/centre-readies-pm-kusum-20-as-focus-shifts-to-feeder-level-solarisation), [natural farming](https://pib.gov.in/PressReleasePage.aspx?PRID=2244625), [crop insurance](https://www.newsonair.gov.in/wild-animal-attacks-paddy-inundation-to-be-covered-under-pmfby-from-kharif-2026/), [PM-RKVY](https://www.narendramodi.in/cabinet-approves-the-pm-rashtriya-krishi-vikas-yojana-586822), [PLI](https://dailypioneer.com/business/pli-schemes-government-disburses-rs-36754-crore), [Vishwakarma](https://newsonair.gov.in/pm-vishwakarma-scheme-completes-three-years-with-30-lakh-beneficiaries-registered/), [ONDC](https://ondc.org/pages/about-us.html), [Sagarmala 2.0](https://www.deccanherald.com/business/union-cabinet-approves-sagarmala-20-scheme-with-rs-887285-crore-for-10-years-4247844), [Vizhinjam](https://www.outlookbusiness.com/news/vizhinjam-port-phase2-expansion-2028), [Kavach](https://swarajyamag.com/infrastructure/indian-railways-expands-kavach-coverage-to-4309-route-km-implementation-underway-across-another-22267-km), [DILRMP 3.0](https://ddnews.gov.in/en/shivraj-singh-chouhan-launches-dilrmp-3-0-with-rs-565-50-crore-outlay-to-build-integrated-gis-based-land-stack/)
 - Money and States: [16th Finance Commission, PRS](https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31), [labour rules](https://www.bdo.in/en-gb/insights/alerts-updates/alert-final-central-rules-notified-under-all-four-labour-codes), [digital rupee, RBI](https://rbi.org.in/scripts/FAQDisplay.aspx?Id=169), [e-rupee pilots](https://telanganatoday.com/rbi-expands-cbdc-pilots-into-subsidy-schemes-and-tokenised-financial-markets), [global MPI](https://hdr.undp.org/content/2026-global-multidimensional-poverty-index-mpi), [national MPI](https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf), [FI-Index](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63164), [deposit insurance](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183), [Income-tax Act](https://www.incometaxindia.gov.in/w/income-tax-act-2025-comes-into-force-from-1st-april-2026), [stablecoins, RBI view](https://www.business-standard.com/finance/news/rbi-cautious-on-crypto-assets-stablecoins-advocates-cbdcs-125123100867_1.html), [REIT](https://www.impriindia.com/insights/policy-update/infrastructure-investment-trusts-2014/), [consumption survey](https://pib.gov.in/PressReleasePage.aspx?PRID=2356957)
-- Climate rules: [transparency report](https://unfccc.int/documents/656939), [carbon market timing](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/111226-interview-indian-industries-show-uneven-carbon-market-readiness-first-trading-by-march-april-2027), [green credit](https://india.mongabay.com/2025/09/green-credit-rules-tweaked-to-favour-canopy-cover-remove-trade-provision/), [CBAM](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en), [greenwashing](https://india.mongabay.com/2024/10/greenwashing-guidelines-a-welcome-step-but-needs-enforcement-says-industry/), [CCUS](https://www.downtoearth.org.in/climate-change/budget-2026-27-sets-aside-rs-20000-crore-to-accelerate-carbon-capture-in-heavy-industry), [MISHTI](https://pib.gov.in/PressReleasePage.aspx?PRID=2309866), [Green Climate Fund](https://www.greenclimate.fund/statement/green-climate-fund-statement-united-states-withdrawal-gcf), [forest facility](https://dialogue.earth/en/forests/the-tropical-forest-forever-facility-turns-one/), [dental amalgam](https://www.unep.org/en/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034), [plastics talks](https://news.mongabay.com/2026/06/with-plastic-treaty-in-limbo-mongabay-speaks-to-top-negotiator-julio-cordano/), [Kigali, PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=1746946), [CDRI](https://en.wikipedia.org/wiki/Coalition_for_Disaster_Resilient_Infrastructure), [biofuels alliance](https://www.manoramayearbook.in/current-affairs/india/2026/03/03/global-biofuels-alliance.html)
+- Climate rules: [transparency report](https://unfccc.int/documents/656939), [carbon market timing](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/111226-interview-indian-industries-show-uneven-carbon-market-readiness-first-trading-by-march-april-2027), [green credit](https://india.mongabay.com/2025/09/green-credit-rules-tweaked-to-favour-canopy-cover-remove-trade-provision/), [CBAM](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en), [greenwashing](https://india.mongabay.com/2024/10/greenwashing-guidelines-a-welcome-step-but-needs-enforcement-says-industry/), [CCUS](https://www.downtoearth.org.in/climate-change/budget-2026-27-sets-aside-rs-20000-crore-to-accelerate-carbon-capture-in-heavy-industry), [MISHTI](https://pib.gov.in/PressReleasePage.aspx?PRID=2309866), [Green Climate Fund](https://www.greenclimate.fund/statement/green-climate-fund-statement-united-states-withdrawal-gcf), [forest facility](https://dialogue.earth/en/forests/the-tropical-forest-forever-facility-turns-one/), [dental amalgam](https://www.unep.org/en/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034), [plastics talks](https://news.mongabay.com/2026/06/with-plastic-treaty-in-limbo-mongabay-speaks-to-top-negotiator-julio-cordano/), [Kigali, PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=1746946), [EPR for metals](https://www.downtoearth.org.in/waste/indias-new-epr-framework-for-non-ferrous-metals-strong-foundation-modest-ambition), [CRZ 2019, PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=1557595), [CDRI](https://en.wikipedia.org/wiki/Coalition_for_Disaster_Resilient_Infrastructure), [biofuels alliance](https://www.manoramayearbook.in/current-affairs/india/2026/03/03/global-biofuels-alliance.html)
 - Ocean, weather, nature: [cloud seeding](https://www.business-standard.com/india-news/second-cloud-seeding-trials-fail-in-delhi-here-s-why-it-didn-t-work-125102900187_1.html), [forecast system](https://pib.gov.in/PressReleasePage.aspx?PRID=2356950), [gibbon](https://theprint.in/ground-reports/hoolock-gibbons-northeast-extinction-counting/2837536), [bleaching, NOAA](https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025), [marine heatwaves, INCOIS](https://incois.gov.in/site/mhw_bulletin.jsp), [cloudburst](https://india.mongabay.com/2025/08/what-are-cloudbursts-why-do-they-occur-and-how-can-cloudburst-risks-be-reduced-explainer/amp/), [gharial](https://www.deccanherald.com/environment/wildlife/gharial-hatching-survey-report-510-nests-found-along-four-rivers-in-four-states-4265032), [turtles](https://www.orissapost.com/olive-ridley-nesting-at-rushikulya-rookery-dips/)
 - Science and energy: [GenomeIndia](https://theprint.in/science/data-of-indias-largest-genome-sequencing-project-is-now-publicly-available-historic-step-says-modi/2438460), [BIRSA 101](https://www.newsonair.gov.in/india-launches-first-indigenous-crispr-gene-therapy-for-sickle-cell-disease/), [NexCAR19](https://www.cancer.gov/news-events/cancer-currents-blog/2024/nexcar19-car-t-cell-therapy-india-nci-collaboration), [edited rice](https://pib.gov.in/PressReleasePage.aspx?PRID=2126802), [Matsya-6000](https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/), [RDI Fund](https://india.entrepreneur.com/business-news/rdi-fund-names-first-19-second-level-fund-managers), [storage funding](https://www.pv-magazine.com/2026/11/06/cabinet-approves-inr-14500-crore-viability-gap-funding-scheme-for-development-of-92-gwh-grid-scale-energy-storage-systems/), [perovskite](https://www.pv-magazine.com/2026/03/02/indian-researchers-build-transparent-perovskite-silicon-tandem-solar-cell-with-30-2-efficiency/), [RNA drugs](https://www.labiotech.eu/in-depth/sirna-technology/), [pig kidneys](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/kidney-xenotransplantation-reaches-two-major-clinical-milestones/), [LIGO-India](https://www.ligo.caltech.edu/news/ligo20260423), [SKA](https://dae.gov.in/india-celebrates-joining-the-ska-observatory-as-a-member-country/), [NISAR](https://www.earthdata.nasa.gov/news/nisar-l-band-data-released-expanding-record-surface-changes), [Lakkundi](https://www.gktoday.in/lidar-survey-to-map-hidden-monuments-at-lakkundi/), [hydrogen mission](https://pib.gov.in/PressReleasePage.aspx?PRID=2189126), [rare earths](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf)
 - Groups, places, lists: [AUKUS](https://www.gov.uk/government/news/from-commitment-to-capability-aukus-progress-in-2026), [I2U2](https://en.wikipedia.org/wiki/I2U2_Group), [IPEF](https://www.mti.gov.sg/trade-international-economic-relations/regional-and-international-platforms/indo-pacific-economic-framework/ipef-pillars-and-agreements/), [FORGE](https://www.latestly.com/agency-news/world-news-india-supports-forge-initiative-a-successor-to-mineral-security-partnership-eam-jaishankar-at-critical-minerals-ministerial-7301859.html/amp), [AIIB](https://aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html), [New Development Bank](https://www.riotimesonline.com/new-development-bank-members-join-rules-2026/), [Silver Notice](https://www.interpol.int/en/News-and-Events/News/2026/Unanimous-INTERPOL-General-Assembly-vote-launches-first-new-colour-coded-Notice-for-over-20-years), [years 2026](https://unric.org/en/un-international-years-2026-rangelands-and-pastoralists-volunteers-and-the-woman-farmer/), [year 2027](https://www.untourism.int/sustainable-development/international-year-of-sustainable-and-resilient-tourism-2027), [sports awards](https://pib.gov.in/PressReleasePage.aspx?PRID=2300762), [CTBT](https://disarmament.unoda.org/wmd/nuclear/ctbt), [Tigray](https://www.chathamhouse.org/2026/10/war-has-returned-tigray-time-it-may-not-stay-ethiopia), [E1 plan](https://www.aljazeera.com/news/2026/8/21/why-israeli-tenders-for-illegal-e1-west-bank-settlement-prompted-outrage), [Suwalki Gap](https://thedefensepost.com/2026/12/26/why-the-suwalki-gap-matters-to-nato/), [IGAD](https://igad.int/wp-content/uploads/2025/12/IGAD-Regrets-Eritreas-Decision-to-Withdraw-from-the-Organisation.pdf), [Zero FIR](https://www.taxmann.com/post/blog/fir-under-section-173-bnss)
