@@ -44,11 +44,12 @@ Most files also have a mind map, "Trap" lines for likely wrong options, a self-t
 
 | Part | Pages |
 |---|---|
-| Core notes, August 2026 to April 2027 (includes 24 pages of running topics, file 09) | 300 |
+| Core notes, August 2026 to April 2027 | 300 |
 | Catch-up notes, March to July 2026 | 60 |
+| Running schemes and concepts (file 09), extra reading for 6–12 January 2027 | 24 |
 | Budget 2027-28 and Economic Survey | 20–24 |
 
-At a steady **4 pages an hour**, the 360 core and catch-up pages take about **90 hours**. These are study pages: self-tests, corrections and sources are extra, so the PDFs are longer.
+At a steady **4 pages an hour**, the 360 core and catch-up pages take about **90 hours**, and file 09 takes about **6 more**. These are study pages: self-tests, corrections and sources are extra, so the PDFs are longer.
 
 ## Still to come
 

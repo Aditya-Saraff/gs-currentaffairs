@@ -445,6 +445,8 @@ I simulated 60,000 papers, each drawn from the 2022–2026 papers. Every plan us
 | Start-ups, handloom, bioeconomy (already in file 02) | 1 | under ½ |
 | **Total** |  | **100** |
 
+**Extra, outside these 100 hours:** file 09, 24 pages, 6 hours, on 6–12 January 2027. With it, the total is about **106 hours**.
+
 **The 60 catch-up pages**
 
 | Part | Pages | Status |
@@ -475,7 +477,7 @@ In files 02 to 05, these points carry the tag `Extra`.
 - "Core pages" leaves out self-tests (about 7 pages), corrections and sources.
 - **August–November** was planned at about **110 pages**. These 95 leave about **15** for Defence, Culture and the quick list.
 - **File 08, Defence, is built: about 10 pages.** That is more than its share of the 15. Its ranks, headquarters, aircraft and exercise tables serve the whole year, so about 3 pages move here from Defence's December–April share. Its total stays **16**, and the plan stays **300**.
-- **File 09, running schemes and concepts, is built: about 24 pages.** A check in January 2027 found 47 past questions on long-running topics that files 01–08 did not cover. These 24 pages come out of the [B] topics planned for December–April, so the plan stays **300**.
+- **File 09, running schemes and concepts, is built: about 24 pages.** A check in January 2027 found 47 past questions on long-running topics that files 01–08 did not cover. Its pages are **extra**: 6 more hours on 6–12 January, outside the 100 hours. So the [B] topics planned for December–April stay in, and the plan is **300 + 60 + 24 = 384 pages**.
 - **[A] now means "revise every cycle"**. [B] means "read once".
 
 ---

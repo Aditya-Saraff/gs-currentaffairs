@@ -4,7 +4,7 @@ Topics that stay in the news for years, so monthly notes rarely explain them. I 
 
 **What UPSC asks here:** who runs it, who qualifies, what it does **not** do, and which term fits which definition. It rarely asks for beneficiary totals. So each entry gives the purpose, the rules and the usual trap.
 
-**How to read this file** (300 + 60 page plan: these pages replace 24 pages of [B] topics from December–April)
+**How to read this file** (**extra reading for 6–12 January 2027**, about 3½ pages a day; it is on top of the 300 + 60 page plan)
 
 | Mark | What to do |
 |---|---|
