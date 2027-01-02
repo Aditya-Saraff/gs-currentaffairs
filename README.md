@@ -19,8 +19,9 @@ Everything is in the [`UPSC CSE 2027`](UPSC%20CSE%202027) folder. Each set has i
 | 06 | **June July 2026** | Catch-up notes, all subjects; built from official releases, news reports and topic lists | [Read](UPSC%20CSE%202027/June%20July%202026/06_June-July_2026_All_Subjects.md) · [PDF](UPSC%20CSE%202027/June%20July%202026/06_June-July_2026_All_Subjects.pdf) |
 | 07 | **March to May 2026** | Catch-up notes, all subjects; built from official releases, news reports and topic lists | [Read](UPSC%20CSE%202027/March%20to%20May%202026/07_March-May_2026_All_Subjects.md) · [PDF](UPSC%20CSE%202027/March%20to%20May%202026/07_March-May_2026_All_Subjects.pdf) |
 | 08 | **Defence and Internal Security** | Commands, ranks, missiles, aircraft, navy, purchases, exercises, borders, cyber fraud | [Read](UPSC%20CSE%202027/Defence%20and%20Internal%20Security/08_Defence_Internal_Security_Aug-Nov_2026.md) · [PDF](UPSC%20CSE%202027/Defence%20and%20Internal%20Security/08_Defence_Internal_Security_Aug-Nov_2026.pdf) |
+| 09 | **Running Schemes and Concepts** | Topics that stay in the news for years: welfare and farm schemes, digital money, carbon markets, biotech, energy storage, groupings, UN years | [Read](UPSC%20CSE%202027/Running%20Schemes%20and%20Concepts/09_Running_Schemes_and_Concepts.md) · [PDF](UPSC%20CSE%202027/Running%20Schemes%20and%20Concepts/09_Running_Schemes_and_Concepts.pdf) |
 
-Files 01–05 and 08 cover **August–November 2026**. The notes refer to each other by file number, for example "see file 05".
+Files 01–05 and 08 cover **August–November 2026**. File 09 is not tied to a month. The notes refer to each other by file number, for example "see file 05".
 
 ## How to read the notes
 
@@ -43,7 +44,7 @@ Most files also have a mind map, "Trap" lines for likely wrong options, a self-t
 
 | Part | Pages |
 |---|---|
-| Core notes, August 2026 to April 2027 | 300 |
+| Core notes, August 2026 to April 2027 (includes 24 pages of running topics, file 09) | 300 |
 | Catch-up notes, March to July 2026 | 60 |
 | Budget 2027-28 and Economic Survey | 20–24 |
 
